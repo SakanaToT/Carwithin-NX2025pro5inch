@@ -7,7 +7,8 @@ on:
 
 jobs:
   build:
-    runs-on: macos-15
+    # 换用 14 的机器，通常比 15 排队快
+    runs-on: macos-14
 
     steps:
     - name: Checkout Code
@@ -15,7 +16,7 @@ jobs:
 
     - name: Build and Archive
       run: |
-        # 编译并导出未签名的 .app
+        # 使用原作者的工程名 TDSCarKit
         xcodebuild archive \
           -project TDSCarKit.xcodeproj \
           -target TDSCarKit \
