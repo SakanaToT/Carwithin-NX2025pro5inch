@@ -7,8 +7,8 @@ on:
 
 jobs:
   build:
-    # 换用 14 的机器，通常比 15 排队快
-    runs-on: macos-14
+
+    runs-on: macos-15-large
 
     steps:
     - name: Checkout Code
