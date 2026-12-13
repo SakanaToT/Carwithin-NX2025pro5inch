@@ -19,7 +19,7 @@ jobs:
         # 使用原作者的工程名 TDSCarKit
         xcodebuild archive \
           -project TDSCarKit.xcodeproj \
-          -target TDSCarKit \
+          -scheme TDSCarKit \
           -configuration Release \
           -sdk iphoneos \
           -archivePath $PWD/build/TDSCarKit.xcarchive \
